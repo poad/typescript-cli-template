@@ -13,12 +13,12 @@
     "test": "vitest run --passWithNoTests",
     "build": "swc --delete-dir-on-start src -d dist",
     "dev": "swc --watch src -d dist",
-    "lint": "oxlint",
-    "lint-fix": "oxlint --fix",
+    "lint": "oxfmt --check && oxlint",
+    "lint-fix": "oxfmt && oxlint --fix",
     "format": "oxfmt",
     "format-check": "oxfmt --check",
     "package": "echo Skip the packaging process",
-    "all": "pnpm lint && pnpm format-check && pnpm test"
+    "all": "pnpm lint && pnpm test"
   },
   "dependencies": {
     "arg": "^5.0.2"
@@ -42,7 +42,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.24.0",
+      "version": "12.25.1",
       "onFail": "download"
     },
     "runtime": {
