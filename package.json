@@ -29,7 +29,7 @@
     "@swc/helpers": "^0.5.24",
     "@types/node": "^26.6.6",
     "chokidar": "^6.0.0",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.0",
     "jiti": "^2.7.0",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
