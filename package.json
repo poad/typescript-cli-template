@@ -27,22 +27,22 @@
     "@swc/cli": "^0.8.2",
     "@swc/core": "^1.16.22",
     "@swc/helpers": "^0.5.24",
-    "@types/node": "^26.6.10",
+    "@types/node": "^26.6.11",
     "chokidar": "^6.0.0",
-    "cross-spawn": "^7.1.0",
+    "cross-spawn": "^8.0.0",
     "jiti": "^2.7.0",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "regenerator-runtime": "^0.14.1",
     "ts-node": "^10.9.2",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8",
+    "vite": "^8.4.1",
     "vitest": "^5.1.2"
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.26.0",
+      "version": "12.28.0",
       "onFail": "download"
     },
     "runtime": {
