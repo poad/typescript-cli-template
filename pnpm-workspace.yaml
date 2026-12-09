@@ -7,25 +7,10 @@ blockExoticSubdeps: true
 minimumReleaseAge: 10080 # 7 days in minutes
 
 minimumReleaseAgeExclude:
-  - pnpm@12.26.0
-  - '@pnpm/exe.android-arm64@12.26.0'
-  - '@pnpm/exe.android-x64@12.26.0'
-  - '@pnpm/exe.darwin-arm64@12.26.0'
-  - '@pnpm/exe.darwin-x64@12.26.0'
-  - '@pnpm/exe.freebsd-x64@12.26.0'
-  - '@pnpm/exe.linux-arm64-musl@12.26.0'
-  - '@pnpm/exe.linux-arm64@12.26.0'
-  - '@pnpm/exe.linux-loong64@12.26.0'
-  - '@pnpm/exe.linux-ppc64@12.26.0'
-  - '@pnpm/exe.linux-riscv64@12.26.0'
-  - '@pnpm/exe.linux-s390x@12.26.0'
-  - '@pnpm/exe.linux-x64-musl@12.26.0'
-  - '@pnpm/exe.linux-x64@12.26.0'
-  - '@pnpm/exe.netbsd-x64@12.26.0'
-  - '@pnpm/exe.win32-arm64@12.26.0'
-  - '@pnpm/exe.win32-x64@12.26.0'
+  - pnpm@12.28.0
+  - node@26.15.0
+
   - cross-spawn@7.1.0
-  - node@26.14.0
 
 overrides:
   cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
